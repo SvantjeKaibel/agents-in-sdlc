@@ -35,11 +35,11 @@ Microsoft Foundry Skill に、既存の Tailspin Toys リポジトリ内でホ�
 1. Copilot CLI に次のプロンプトを入力します。
 
     ```text
-    Use the Microsoft Foundry Skill to scaffold a hosted Backer Concierge in this existing repository using the project and model deployment we selected. Start from the Python 3.13 Basic hosted-agent sample, use Microsoft Agent Framework with the Responses API and code deployment, and keep the agent in agent/backer-concierge. Keep one azure.yaml at the repository root with a service using host: azure.ai.agent.
+    Microsoft Foundry Skill を使用し、この既存リポジトリに、選択したプロジェクトとモデルのデプロイを使うホスト型 Backer Concierge のひな形を作成してください。Python 3.13 の Basic ホスト型エージェントサンプルから開始し、Microsoft Agent Framework、Responses API、コードデプロイを使用し、エージェントは `agent/backer-concierge` に配置します。リポジトリのルートに、`host: azure.ai.agent` を使用するサービスを含む `azure.yaml` を 1 件だけ配置してください。
 
-    Ground every answer in db/catalog.json. Never invent games, publishers, ratings, funding totals, backer counts, pledge tiers, prices, player counts, play times, or release dates. Ask one short clarifying question when a request is vague and preserve conversation context. Ensure the catalog is copied into the deployable service during preparation so the deployed agent never depends on a file outside its service directory. Add focused tests for catalog loading and grounding behavior.
+    回答はすべて `db/catalog.json` に根拠を置いてください。ゲーム、出版社、評価、資金調達総額、支援者数、支援階層、価格、プレイヤー数、プレイ時間、発売日を捏造しないでください。リクエストが曖昧な場合は短い確認の質問を 1 件だけ行い、会話の文脈を維持してください。準備時にカタログをデプロイ可能なサービスへコピーし、デプロイ後のエージェントがサービス ディレクトリ外のファイルに依存しないようにします。カタログの読み込みと根拠に基づく動作に関する対象を絞ったテストを追加してください。
 
-    Scaffold and test locally, but do not deploy the hosted agent yet. Stop and ask me to authenticate if needed.
+    ローカルでひな形を作成してテストしますが、ホスト型エージェントはまだデプロイしないでください。必要に応じて認証を求めて停止してください。
     ```
 
 2. セッションを確認し、Foundry プロジェクト、モデルのデプロイ、エージェント名、環境に関する質問に答えます。
@@ -79,7 +79,7 @@ Microsoft Foundry Skill に、既存の Tailspin Toys リポジトリ内でホ�
 4. サービスを起動する前に、対象を絞ったテストを実行し、生成された構成を確認するよう Copilot に依頼します。
 
     ```text
-    Run the focused Backer Concierge tests. Then verify that the selected model deployment, Responses API protocol, service path, startup command, catalog preparation step, and azure.ai.agent host configuration are consistent. Fix only problems in this hosted-agent project and rerun the failed checks.
+    Backer Concierge の対象を絞ったテストを実行してください。続いて、選択したモデルのデプロイ、Responses API プロトコル、サービス パス、起動コマンド、カタログ準備手順、`azure.ai.agent` ホスト設定が一致していることを確認します。このホスト型エージェントプロジェクトの問題だけを修正し、失敗したチェックを再実行してください。
     ```
 
     対象を絞ったテストがすべて成功するまでは、先に進まないでください。

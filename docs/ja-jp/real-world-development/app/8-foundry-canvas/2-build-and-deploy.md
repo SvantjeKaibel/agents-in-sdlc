@@ -103,7 +103,7 @@ Canvas は、Backer Concierge を既存のモデルデプロイに接続する�
 11. **カタログ外の情報を求める質問**をテストします。
 
     ```text
-    Do you have Wingspan? If not, what's the closest thing you've got?
+    Wingspan はありますか。ない場合は、最も近いゲームは何ですか？
     ```
 
     期待される結果: Wingspan はカタログにないと伝え、外部知識からその説明をせず、実在する Tailspin のタイトルの案内に切り替えます。
@@ -127,11 +127,11 @@ Canvas は、Backer Concierge を既存のモデルデプロイに接続する�
 14. 同じ会話で次のプロンプトを送信し、**会話の継続性**をテストします。
 
     ```text
-    Show me two highly rated strategy games.
+    評価の高いストラテジーゲームを 2 件教えてください。
     ```
 
     ```text
-    Which of those has the higher rating?
+    そのうちどれの評価が高いですか？
     ```
 
     期待される結果: 2 回目の応答では、最初の応答にあった 2 つのタイトルだけを参照し、カタログの評価を正しく比較します。

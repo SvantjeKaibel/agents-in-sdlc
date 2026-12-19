@@ -83,7 +83,7 @@ lastUpdated: 2026-07-09
 1. 指示ファイルを使用し、新しく追加した要件に合わせてコードを更新するよう Copilot に依頼します。
 
    ```plaintext
-   We just updated our instructions and code guidance. Can you please update the code you generated to match that guidance?
+   指示とコードガイダンスを更新しました。生成したコードをそのガイダンスに合わせて更新してください。
    ```
 
 2. 右上の **Changes** を選択してコードの変更を開きます。

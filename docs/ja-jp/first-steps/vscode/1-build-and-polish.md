@@ -19,7 +19,7 @@ lastUpdated: 2026-09-28
 Copilot Chat で次のプロンプトを送信します。
 
 ```plaintext
-Create a colorful, accessible space exploration quiz with 10 questions in a single index.html. Add a progress bar, score counter, animated correct and incorrect feedback, and a results screen. Use no server or dependencies. Open it in the VS Code integrated browser.
+カラフルでアクセシブルな宇宙探索クイズを作成してください。単一の `index.html` に 10 問を含め、進捗バー、スコアカウンター、正解・不正解のアニメーションフィードバック、結果画面を追加します。サーバーや依存関係は使用しないでください。VS Code の統合ブラウザーで開いてください。
 ```
 
 1. エディターで生成されたファイルをレビューします。

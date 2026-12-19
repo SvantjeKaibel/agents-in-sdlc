@@ -20,7 +20,7 @@ lastUpdated: 2026-09-28
 `space-quiz` セッションで次のプロンプトを送信します。
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+宇宙探索クイズを作成してください。10 問の問題、進捗バー、スコアカウンター、カラフルなアニメーションフィードバック（正解は緑、不正解は赤でシェイク）を含めます。最後に絵文字リアクション付きの結果画面を表示し、狭い列の中央に配置します。単一の `index.html` を使用し、サーバーや依存関係を追加しないでください。洗練されたサンセリフ体、本文は 14～16 px、`prefers-color-scheme` を適用します。統合ブラウザーで開いてください。
 ```
 
 エージェントの作業が完了したら、数問に回答し、次を確認します。
@@ -42,7 +42,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 3. 次のプロンプトを送信します。
 
    ```plaintext
-   Make the selected element feel more like a mission-control display. Keep it accessible and preserve the existing light and dark themes.
+   選択した要素をミッションコントロール風に見せてください。アクセシブルなまま、既存のライトテーマとダークテーマを維持してください。
    ```
 
 4. 統合ブラウザーが更新される様子を見て、変更を確認します。

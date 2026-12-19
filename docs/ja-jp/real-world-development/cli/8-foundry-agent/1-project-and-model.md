@@ -91,7 +91,7 @@ Azure で Backer Concierge をホストし、Copilot CLI の支援を受けな�
 1. Copilot CLI に戻り、次を入力します。
 
     ```text
-    Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+    プロジェクトの依存関係をインストールし、データベースを初期データでセットアップしてから、既存の `db:export` スクリプトを実行してください。コマンド出力を表示し、`db/catalog.json` の構造と根拠として使える範囲を要約してください。
     ```
 
     Copilot は、次と同等のコマンドを実行するはずです。
@@ -126,7 +126,7 @@ Copilot が Azure リソースを作成したり、エージェントのコー�
 1. Copilot にプロジェクトの作成を依頼します。リソースの作成を承認する前に、選択したサブスクリプション、リージョン、クォータ、推定コストを確認します。
 
     ```text
-    Use the Microsoft Foundry Skill to create a public Foundry project for this project. Use the resource group rg-tailspin-toys and project name tailspin-toys.
+    Microsoft Foundry Skill を使用して、このプロジェクト用のパブリックな Foundry プロジェクトを作成してください。リソースグループには `rg-tailspin-toys`、プロジェクト名には `tailspin-toys` を使用してください。
     ```
 
     ![パブリックな Foundry プロジェクトを作成する](../../../../_images/cli-8-create-foundry-project.png)
@@ -134,7 +134,7 @@ Copilot が Azure リソースを作成したり、エージェントのコー�
 2. プロジェクトの準備ができたら、Copilot にモデルの提案を依頼します。
 
     ```text
-    Use the Microsoft Foundry Skill to recommend two or three current chat models available in the tailspin-toys project for the Backer Concierge acceptance criteria in the issue titled "Add a Backer Concierge assistant for catalog questions". Prioritize low latency, instruction following, grounding fidelity, available quota, and models that aren't approaching retirement. There is no complex math or multi-step planning. Explain the tradeoffs and wait for me to choose a model from the recommended options.
+    Microsoft Foundry Skill を使用し、`tailspin-toys` プロジェクトで利用可能な現在のチャットモデルを 2～3 件提案し、「Add a Backer Concierge assistant for catalog questions」というタイトルの Issue に記載された Backer Concierge の受け入れ基準を満たすものを選んでください。低レイテンシー、指示への追従、根拠の忠実性、利用可能なクォータ、提供終了が近くないモデルを優先します。複雑な計算や複数ステップの計画は不要です。トレードオフを説明し、提案された選択肢から私がモデルを選ぶまで待ってください。
     ```
 
     Copilot から、推奨された選択肢の中からモデルを選ぶよう求められる場合があります。
@@ -195,7 +195,7 @@ Copilot が Azure リソースを作成したり、エージェントのコー�
 4. Copilot CLI に戻り、次を入力します。
 
     ```text
-    Use the Microsoft Foundry Skill to test my deployed model directly in the tailspin-toys project without creating an agent. Ground it with content from @db/catalog.json and ask: "I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?" Show me the response and useful metadata like tokens used and response time (only if you can obtain it). Do not change files or create resources.
+    Microsoft Foundry Skill を使用し、エージェントを作成せずにデプロイ済みモデルを `tailspin-toys` プロジェクトで直接テストしてください。`@db/catalog.json` の内容を根拠にして、「バグを追跡するパズルゲームが好きです。どれを支援すればよく、どれだけ資金調達されていますか？」と問いかけます。応答と、取得できる場合はトークン数や応答時間などの有用なメタデータを表示してください。ファイルを変更したりリソースを作成したりしないでください。
     ```
 
     ![カタログに実在するゲームを勧め、資金調達データがないことを伝える Foundry モデルの回答](../../../../_images/cli-8-foundry-agent-response.png)

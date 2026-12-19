@@ -16,13 +16,15 @@ A lo largo de estos ejercicios instalarás y autenticarás Copilot CLI, y despu�
 |----------|-------|-------------|
 | [0. Requisitos previos][ex0] | Configuración | Crea tu repositorio y tu codespace |
 | [1. Instalación de Copilot CLI][ex1] | Instalación | Instala y autentica Copilot CLI |
-| [2. Instrucciones personalizadas][ex2] | Contexto | Añade una instrucción y comprueba cómo la sigue Copilot CLI |
-| [3. Generación de código][ex3] | Generación de código | Usa el modo de planificación y genera funcionalidades |
-| [4. Pruebas con Playwright MCP][ex4] | Herramientas externas | Añade el servidor MCP de Playwright y prueba tu funcionalidad en un navegador |
-| [5. Habilidades de agente][ex5] | Habilidades | Mejora Copilot con habilidades especializadas |
-| [6. Agentes personalizados][ex6] | Agentes | Revisa y usa agentes personalizados |
-| [7. Comandos de barra][ex7] | Funciones de CLI | Explora el contexto, los modelos, el uso compartido y la delegación opcional al agente en la nube |
-| [9. Repaso][ex9] | Resumen | Repasa los conceptos clave y los próximos pasos |
+| [2. Añadir valoraciones por estrellas][ex2] | Victoria rápida | Muestra una valoración existente en las tarjetas de juegos y crea la primera solicitud de incorporación de cambios |
+| [3. Modos de agente: Plan y Autopilot][ex3] | Generación de código | Usa una incidencia para acordar un plan e implementar el filtrado |
+| [4. Orientar a Copilot con instrucciones personalizadas][ex4] | Contexto | Añade instrucciones y aplica el nuevo estándar al código |
+| [5. Personalizar y usar una habilidad quality-checks][ex5] | Habilidades | Ejecuta comprobaciones repetibles de calidad |
+| [6. Validar con Playwright MCP][ex6] | Herramientas externas | Añade el servidor MCP de Playwright y prueba la funcionalidad en un navegador |
+| [7. Crear y utilizar un agente de QA][ex7] | Agentes | Coordina requisitos, pruebas y resultados del navegador |
+| [8. Crear y fusionar la solicitud de incorporación de cambios][ex8] | Solicitud de incorporación de cambios | Revisa el cambio completo y utiliza Agent Merge |
+| [9. Comandos de barra en Copilot CLI][ex9] | Funciones de CLI | Gestiona el contexto, los modelos, el uso compartido y la delegación opcional |
+| [10. Resumen y próximos pasos][ex10] | Resumen | Repasa los conceptos clave y los próximos pasos |
 | [Opcional: incorpora Foundry][foundry] | Agentes hospedados | Prepara un modelo, crea y despliega el concierge y conéctalo al sitio web en tres módulos |
 
 ## Requisitos previos
@@ -47,11 +49,13 @@ Antes de asistir a este taller, asegúrate de tener:
 
 [ex0]: 0-prerequisites/
 [ex1]: 1-install-copilot-cli/
-[ex2]: 2-custom-instructions/
-[ex3]: 3-generating-code/
-[ex4]: 4-mcp/
+[ex2]: 2-add-star-rating/
+[ex3]: 3-agent-modes/
+[ex4]: 4-custom-instructions/
 [ex5]: 5-agent-skills/
-[ex6]: 6-custom-agents/
-[ex7]: 7-slash-commands/
+[ex6]: 6-mcp-playwright/
+[ex7]: 7-qa-agent/
 [foundry]: 8-foundry-agent/
-[ex9]: 9-review/
+[ex8]: 8-create-pull-request/
+[ex9]: 9-cli-power-tools/
+[ex10]: 10-review/

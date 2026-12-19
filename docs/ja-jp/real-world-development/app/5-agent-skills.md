@@ -46,7 +46,7 @@ Tailspin Toys チームが単体テスト、lint、型チェックの実行用�
 2. 次のプロンプトを使ってスキルを呼び出します。
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    ユニットテスト、lint、型チェックについて `quality-checks` skill を実行してください。
     ```
 
 3. 最後に表示されるレポートを確認します。
@@ -75,7 +75,7 @@ Tailspin Toys チームが単体テスト、lint、型チェックの実行用�
 2. 次のプロンプトを使ってスキルを呼び出します。
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    ユニットテスト、lint、型チェックについて `quality-checks` skill を実行してください。
     ```
 
 3. 最後に表示されるレポートを確認します。

@@ -20,7 +20,7 @@ lastUpdated: 2026-10-05
 次のプロンプトを送信します。
 
 ```plaintext
-Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
+space quiz を確認し、それぞれ短いセッションで完結できる、焦点を絞った機能アイデアを 3 件提案してください。各アイデアごとに、明確なタイトル、利用者を中心とした説明、受け入れ基準を持つ GitHub Issue を作成します。まだ実装しないでください。
 ```
 
 **Issues** を開いて 3 つの Issue をレビューし、価値が明確で、無理なく取り組める範囲のものを 1 つ選びます。
@@ -38,7 +38,7 @@ Review the space quiz and suggest three focused feature ideas that could each be
 5. 次のプロンプトを送信します。
 
    ```plaintext
-   Implement this issue completely. Keep the single-file, dependency-free design, test the behavior in the integrated browser, and summarize the changes when finished.
+   この Issue を完全に実装してください。単一ファイルかつ依存関係なしの設計を維持し、統合ブラウザーで動作をテストし、完了時に変更内容を要約してください。
    ```
 
 新しい worktree は、レビューしてマージする準備が整うまで、この機能をデフォルトブランチから分離します。

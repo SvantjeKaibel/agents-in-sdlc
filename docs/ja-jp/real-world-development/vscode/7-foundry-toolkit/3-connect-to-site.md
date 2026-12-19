@@ -39,14 +39,14 @@ next: false
 1. Copilot にプロキシの作成を依頼します。
 
    ```text
-   Add a local Azure Functions proxy in api for the static Astro site to call my deployed Backer Concierge securely during development. Use my existing local Azure sign-in to call the hosted agent, keep all credentials out of the browser, protect conversation state with opaque handles, validate requests, sanitize errors, add focused tests, and configure the Astro dev server so /api requests reach the local Function. Don't create public deployment infrastructure.
+   静的な Astro サイトが開発中にデプロイ済みの Backer Concierge を安全に呼び出せるよう、ローカル Azure Functions プロキシを `api` に追加してください。既存のローカル Azure サインインを使ってホスト型エージェントを呼び出し、すべての資格情報をブラウザーから除外し、不透明なハンドルで会話状態を保護し、リクエストを検証し、エラーをサニタイズし、対象を絞ったテストを追加し、ローカルの Function に `/api` リクエストが到達するよう Astro 開発サーバーを設定してください。公開デプロイ基盤は作成しないでください。
    ```
 
 2. 受け入れる前に変更をレビューします。資格情報と Foundry の会話識別子がサーバーにとどまり、ローカル設定がバージョン管理から除外され、リクエストに制限が設けられ、対象を絞ったテストに合格していることを確認します。
 3. UI を構築する前に、バックエンドが動作することを確かめます。
 
    ```text
-   Start the local Functions host and test /api/concierge by asking "Which games are under $30?" Show me the sanitized response and confirm that no credentials or internal conversation identifiers are returned.
+   ローカルの Functions ホストを起動し、「Which games are under $30?」と問いかけて `/api/concierge` をテストしてください。サニタイズされた応答を表示し、資格情報や内部会話識別子が返されないことを確認してください。
    ```
 
 4. ターミナルの応答を確認します。回答を含む `response` プロパティを持つ有効な JSON であり、価格情報のでっち上げがなく、資格情報や内部の会話識別子を含まないことが期待されます。確認に失敗した場合は、Copilot に修正を依頼し、バックエンドのテストを繰り返します。
@@ -59,7 +59,7 @@ next: false
 1. Copilot にウィジェットの追加を依頼します。
 
    ```text
-   Add an accessible Backer Concierge chat widget to the Astro site. Connect it to /api/concierge, preserve the conversation using the returned opaque handle, follow the existing design guidance, support keyboard use, and make it testable.
+   アクセシブルな Backer Concierge チャットウィジェットを Astro サイトへ追加してください。`/api/concierge` に接続し、返された不透明なハンドルを使って会話を維持し、既存のデザインガイダンスに従い、キーボード操作をサポートし、テスト可能な実装にしてください。
    ```
 
    ![Backer Concierge のチャットウィジェットの動作を示すスクリーンショット](../../../../_images/tailspin-toys-backer-concierge-agent.png)
@@ -67,7 +67,7 @@ next: false
 2. Function とサイトを実行したまま、体験全体を検証します。
 
    ```text
-   Use Playwright MCP to test the Backer Concierge widget end to end. Verify the core chat flow, conversation continuity, keyboard and accessibility behavior, grounding boundaries, and safe use of the local proxy. Report the results and fix any failures.
+   Playwright MCP を使用して Backer Concierge ウィジェットをエンドツーエンドでテストしてください。基本的なチャットフロー、会話の継続性、キーボード操作とアクセシビリティ、根拠の境界、ローカルプロキシの安全な使用を確認します。結果を報告し、失敗があれば修正してください。
    ```
 
 3. テスト結果と変更を Issue の受け入れ基準に照らしてレビューします。基準は、根拠に基づく回答、資金調達額をでっち上げないこと、確認の質問を 1 つすること、アクセシビリティに対応した UI、エンドツーエンドのテストカバレッジです。問題が修正され、影響する確認が再実行されたことを確認します。

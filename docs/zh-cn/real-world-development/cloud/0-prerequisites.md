@@ -1,0 +1,68 @@
+---
+title: "练习 0：先决条件"
+authors:
+  - geektrainer
+lastUpdated: 2026-06-30
+---
+
+开始 Copilot 云智能体练习前，请准备好所需环境。你将创建 Tailspin Toys 资源库的副本，并启动一个可以编辑指令文件、审查云智能体成果的 [codespace][codespaces]。
+
+## 设置实验资源库
+
+要为将要编写的代码创建资源库副本，请根据[模板][template-repository]创建一个实例。新实例将包含实验所需的全部文件，你将在完成练习时使用它。
+
+1. 在新的浏览器窗口中，导航到 [Tailspin Toys 模板][tailspin-template]。
+2. 在实验资源库页面中选择 **Use this template** 按钮，创建资源库副本，然后选择 **Create a new repository**。
+
+    ![Use this template 按钮](../../../_images/ex0-use-template.png)
+
+3. 如果你正在参加由 GitHub 或 Microsoft 主办的研讨会，请按照导师提供的说明操作。否则，请在可使用 GitHub Copilot 的组织中创建新资源库。
+
+    ![输入资源库模板设置](../../../_images/ex0-repository-settings.png)
+
+4. 记下所创建的资源库路径（**organization-or-user-name/repository-name**），稍后实验中会用到。
+
+## 创建 codespace
+
+接下来，使用 codespace 完成实验练习。
+
+[GitHub Codespaces][codespaces] 是一种云端开发环境，可直接在浏览器中编写、运行和调试代码。它提供功能完整的 IDE，并支持多种编程语言、扩展和工具。
+
+1. 导航到新建的资源库。
+2. 选择绿色的 **Code** 按钮。
+
+    ![选择 Code 按钮](../../../_images/ex0-code-button.png)
+
+3. 选择 **Codespaces** 选项卡，然后选择 **+** 按钮创建新的 Codespace。
+
+    ![创建新的 codespace](../../../_images/ex0-create-codespace.png)
+
+Codespace 的创建可能需要几分钟，不过这仍远快于手动安装全部服务！在等待期间，可以先探索 GitHub Copilot 的其他功能，下一步会介绍它们。
+
+> [!CAUTION]
+> 后续练习会再次使用此 codespace。暂时请在浏览器标签页中保持它处于打开状态。
+
+> [!NOTE]
+> 本工作坊可在 codespace 或本地 [dev container][dev-containers] 中运行。两者都能确保环境预装了顺畅完成工作所需的全部先决条件。如果希望在本地运行，请打开克隆后的资源库，在提示时选择 **Reopen in Container**；VS Code 会构建与 codespace 相同的 dev container。
+
+[codespaces]: https://github.com/features/codespaces
+[dev-containers]: https://code.visualstudio.com/docs/devcontainers/containers
+
+## 总结
+
+恭喜，你已创建实验资源库副本！现在也已开始创建 codespace，后续可与 Copilot 云智能体协作使用。
+
+## 下一步
+
+接下来添加云智能体将遵循的自定义指令。继续学习[练习 1 - 自定义指令][next-lesson]。
+
+## 资源
+
+- [GitHub Codespaces 概述][codespaces]
+- [通过模板创建资源库][template-repository]
+- [Codespaces 入门][codespaces-quickstart]
+
+[tailspin-template]: https://github.com/github-samples/tailspin-toys
+[template-repository]: https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository
+[codespaces-quickstart]: https://docs.github.com/codespaces/getting-started/quickstart
+[next-lesson]: ../1-custom-instructions/

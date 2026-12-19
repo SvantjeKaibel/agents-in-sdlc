@@ -42,7 +42,7 @@ lastUpdated: 2026-10-05
 4. `/model`을 실행하고 다음 섹션의 우선순위에 따라 모델을 선택합니다.
 5. 아직 설치하지 않았다면 선택적으로 [GitHub CLI][gh-cli]를 설치합니다.
 
-![space-quiz라는 제목의 터미널 창에 표시된 Copilot CLI 일러스트레이션. 이 폴더의 파일을 신뢰할지 묻고 Yes, proceed가 선택되어 있으며, 세션의 모델을 선택하는 /model 명령과 모든 슬래시 명령을 나열하는 /help 명령을 제안합니다. 프롬프트 줄에는 Create a space exploration quiz가 표시되어 있습니다.](../../../_images/first-steps-cli-welcome.svg)
+![space-quiz라는 제목의 터미널 창에 표시된 Copilot CLI 일러스트레이션. 이 폴더의 파일을 신뢰할지 묻고 Yes, proceed가 선택되어 있으며, 세션의 모델을 선택하는 /model 명령과 모든 슬래시 명령을 나열하는 /help 명령을 제안합니다. 프롬프트 줄에는 우주 탐험 퀴즈 만들기가 표시되어 있습니다.](../../../_images/first-steps-cli-welcome.svg)
 
 CLI는 신뢰 여부를 묻는 메시지와 `/model` 등 몇 가지 시작 명령을 표시합니다.
 

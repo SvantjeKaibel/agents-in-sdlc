@@ -28,7 +28,7 @@ Os canvases são **bidirecionais**: o agente pode atualizar o canvas enquanto tr
 Alguns exemplos comuns incluem:
 
 - **Canvases Markdown** para planejar o dia e priorizar issues e pull requests.
-- **Quadros Kanban agênticos** nos quais pessoas e agentes adicionam cards e movem o trabalho entre colunas.
+- **Quadros Kanban colaborativos com agentes**, nos quais pessoas e agentes adicionam cards e movem o trabalho entre colunas.
 - **Quadros de triagem de issues** que resumem as principais issues e os temas recorrentes de um repositório.
 
 ## Por que usar um canvas?

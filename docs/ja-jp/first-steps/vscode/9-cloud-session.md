@@ -27,7 +27,7 @@ lastUpdated: 2026-10-05
 2. 新しいセッションを開始し、明確な受け入れ条件を持つ、単独で完結する機能を依頼します。
 
    ```plaintext
-   Add a theme picker to the space quiz with three named themes: Deep Space, Launch Pad, and Lunar. Persist the choice in localStorage, keep everything in the single index.html with no dependencies, keep contrast accessible in every theme, and open a pull request when the tests pass.
+   3 つの名前付きテーマ（Deep Space、Launch Pad、Lunar）を持つテーマピッカーを space quiz に追加してください。選択を `localStorage` に保存し、依存関係を追加せずすべてを単一の `index.html` に収め、すべてのテーマでアクセシブルなコントラストを維持し、テストが成功したらプルリクエストを作成してください。
    ```
 
 3. ノートパソコンを閉じます。作業は GitHub で続き、プルリクエストとして届きます。

@@ -12,7 +12,7 @@ lastUpdated: 2026-06-30
 ```yaml
 ---
 name: make-contribution
-description: All changes to code must follow the guidance documented in the repository. Before any issue is filed, branch is made, commits generated, or pull request (or PR) created, a search must be done to ensure the right steps are followed. Whenever asked to create an issue, commit messages, to push code, or create a PR, use this skill so everything is done correctly.
+description: 所有代码更改都必须遵循资源库中的指导。在创建议题、切换分支、生成提交消息或创建拉取请求（PR）之前，先完成搜索以确保遵循正确步骤。无论何时被要求创建议题、提交消息、推送代码或创建 PR，都应使用此技能确保操作正确。
 ---
 ```
 
